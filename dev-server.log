@@ -18,3 +18,25 @@
  GET / 200 in 6.3s (next.js: 5.8s, proxy.ts: 151ms, generate-params: 750ms, application-code: 288ms)
  GET / 200 in 76ms (next.js: 17ms, proxy.ts: 5ms, generate-params: 12ms, application-code: 54ms)
 ✓ Compiled in 73ms
+✓ Compiled in 234ms
+✓ Compiled in 272ms
+✓ Compiled in 53ms
+✓ Compiled in 51ms
+✓ Compiled in 50ms
+✓ Compiled in 50ms
+✓ Compiled in 45ms
+✓ Compiled in 69ms
+✓ Compiled in 72ms
+ GET / 200 in 553ms (next.js: 132ms, proxy.ts: 54ms, generate-params: 19ms, application-code: 367ms)
+ GET /produktsiya/ 200 in 1068ms (next.js: 915ms, proxy.ts: 5ms, generate-params: 586ms, application-code: 148ms)
+ GET /produktsiya/plasticproof/ 200 in 1023ms (next.js: 869ms, proxy.ts: 4ms, generate-params: 593ms, application-code: 151ms)
+ GET /resheniya/gidrokostyumy/ 200 in 1135ms (next.js: 1039ms, proxy.ts: 4ms, generate-params: 764ms, application-code: 92ms)
+ GET /blog/ 200 in 1118ms (next.js: 1004ms, proxy.ts: 3ms, generate-params: 632ms, application-code: 111ms)
+ GET /blog/kak-vybrat-germetichnuyu-molniyu/ 200 in 2.1s (next.js: 1506ms, proxy.ts: 4ms, generate-params: 1081ms, application-code: 578ms)
+ GET /kontakty/ 200 in 1151ms (next.js: 1078ms, proxy.ts: 4ms, generate-params: 775ms, application-code: 69ms)
+ GET /faq/ 200 in 1145ms (next.js: 1063ms, proxy.ts: 3ms, generate-params: 775ms, application-code: 79ms)
+ GET /sitemap.xml 200 in 310ms (next.js: 294ms, application-code: 17ms)
+ GET /nonexistent/ 404 in 324ms (next.js: 248ms, proxy.ts: 4ms, application-code: 72ms)
+ GET /produktsiya/plasticproof/ 200 in 149ms (next.js: 25ms, proxy.ts: 4ms, generate-params: 19ms, application-code: 119ms)
+ GET /blog/kak-vybrat-germetichnuyu-molniyu/ 200 in 119ms (next.js: 22ms, proxy.ts: 4ms, generate-params: 16ms, application-code: 93ms)
+ GET / 200 in 156ms (next.js: 29ms, proxy.ts: 5ms, generate-params: 22ms, application-code: 121ms)

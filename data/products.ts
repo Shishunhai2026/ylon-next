@@ -40,7 +40,7 @@ export const products: Product[] = [
       { q: 'Можно ли заказать молнию нестандартной длины?', a: 'Да, мы производим молнии любой длины под заказ. Стандартные длины — от 30 см до 300 см.' },
       { q: 'Какие цвета доступны?', a: 'Стандартные цвета: чёрный и белый. Под заказ доступен любой цвет по шкале Pantone при MOQ от 2000 м.' },
     ],
-    images: ['/images/germetichnaya-molniya.JPG', '/images/germetichnaya-molniya-1A9A7503.JPG'],
+    images: ['/images/plasticproof-01.jpg', '/images/plasticproof-02.jpg', '/images/plasticproof-03.jpg'],
   },
   {
     slug: 'metalproof',
@@ -70,7 +70,7 @@ export const products: Product[] = [
       { q: 'Подходит ли METALPROOF для военного применения?', a: 'Да, METALPROOF разработана с учётом требований MIL-SPEC. Используется в защитных костюмах РХБЗ, спасательном снаряжении.' },
       { q: 'Какой максимальный размер доступен?', a: 'Ширина ленты до 100 мм. Длина под заказ — до 500 см для специальных применений.' },
     ],
-    images: ['/images/alternativa-tizip-1A9A7523.JPG', '/images/alternativa-tizip-1A9A7537.JPG'],
+    images: ['/images/metalproof-01.jpg', '/images/metalproof-02.jpg'],
   },
   {
     slug: 'easyproof',
@@ -100,7 +100,7 @@ export const products: Product[] = [
       { q: 'Чем EASYPROOF отличается от PLASTICPROOF?', a: 'EASYPROOF использует нейлоновую спираль и PU-покрытие — легче и дешевле, но с меньшей герметичностью (100 vs 700 мбар).' },
       { q: 'Какие размеры доступны?', a: 'Размеры #3, #5, #8, #10. #5 и #8 наиболее популярны для туристического снаряжения.' },
     ],
-    images: ['/images/tpu-molniya.jpg', '/images/germetichnaya-zastezhka-molniya.jpg'],
+    images: ['/images/easyproof-01.jpg', '/images/easyproof-02.jpg'],
   },
   {
     slug: 'promyshlennye',
@@ -130,7 +130,7 @@ export const products: Product[] = [
       { q: 'Какой максимальный размер ворот?', a: 'Максимальная длина молнии — 15 метров. Ширина ленты до 150 мм. Индивидуальные размеры под проект.' },
       { q: 'Какой срок службы?', a: 'Ресурс >100 000 циклов открытия/закрытия. При правильной эксплуатации — 5-10 лет.' },
     ],
-    images: ['/images/promyshlennaya-germetichnaya-molniya .jpg', '/images/germetichnaya-molniya (2).JPG'],
+    images: ['/images/industrial-01.jpg', '/images/industrial-02.jpg'],
   },
   {
     slug: 'ognestojkie',
@@ -160,7 +160,7 @@ export const products: Product[] = [
       { q: 'Какие сертификаты огнестойкости?', a: 'Соответствует EN 533 (Index 3) и требованиям NFPA 1971 для защитной одежды пожарных.' },
       { q: 'Можно ли стирать изделия с этой молнией?', a: 'Да, арамидная лента устойчива к многократным промышленным стиркам при температуре до 95°C.' },
     ],
-    images: ['/images/alternativa-YKK-1A9A7512.JPG', '/images/alternativa-YKK-1A9A7538.JPG'],
+    images: ['/images/fireproof-01.jpg', '/images/fireproof-02.jpg'],
   },
 ];
 
