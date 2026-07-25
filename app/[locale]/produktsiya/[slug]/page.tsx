@@ -1,0 +1,108 @@
+import type { Metadata } from 'next';
+import { notFound } from 'next/navigation';
+import Breadcrumbs from '@/components/layout/Breadcrumbs';
+import BreadcrumbSchema from '@/components/seo/BreadcrumbSchema';
+import ProductHero from '@/components/sections/ProductHero';
+import ProductFeatures from '@/components/sections/ProductFeatures';
+import ProductSpecs from '@/components/sections/ProductSpecs';
+import FAQ from '@/components/ui/FAQ';
+import CTASection from '@/components/ui/CTASection';
+import ComparisonTable from '@/components/ui/ComparisonTable';
+import Section from '@/components/ui/Section';
+import { getProduct, products } from '@/data/products';
+import { LOCALES } from '@/lib/constants';
+
+interface Props {
+  params: Promise<{ locale: string; slug: string }>;
+}
+
+export function generateStaticParams() {
+  return LOCALES.flatMap((locale) =>
+    products.map((product) => ({ locale, slug: product.slug }))
+  );
+}
+
+export async function generateMetadata({ params }: Props): Promise<Metadata> {
+  const { slug } = await params;
+  const product = getProduct(slug);
+  if (!product) return {};
+
+  return {
+    title: `${product.name} — ${product.nameRu}`,
+    description: product.heroDescription,
+    keywords: `герметичная молния ${product.name}, ${product.nameRu}, купить ${product.name}`,
+  };
+}
+
+export default async function ProductPage({ params }: Props) {
+  const { slug } = await params;
+  const product = getProduct(slug);
+  if (!product) notFound();
+
+  const allProducts = products.filter((p) => p.slug !== slug);
+
+  const specRow = (index: number, label: string) => ({
+    label,
+    values: [
+      product.specs[index]?.value || '—',
+      ...allProducts.map((p) => p.specs[index]?.value || '—'),
+    ],
+  });
+
+  const comparisonRows = [
+    specRow(0, 'Тип зубьев'),
+    specRow(1, 'Покрытие'),
+    specRow(2, 'Герметичность'),
+    specRow(3, 'Прочность'),
+  ];
+
+  return (
+    <>
+      <BreadcrumbSchema
+        items={[
+          { name: 'Главная', path: '/' },
+          { name: 'Продукция', path: '/produktsiya' },
+          { name: product.name, path: `/produktsiya/${product.slug}` },
+        ]}
+      />
+      <Breadcrumbs
+        items={[
+          { label: 'Главная', href: '/' },
+          { label: 'Продукция', href: '/produktsiya' },
+          { label: product.name },
+        ]}
+      />
+      <ProductHero
+        name={product.name}
+        nameRu={product.nameRu}
+        description={product.heroDescription}
+        image={product.images[0]}
+      />
+      <ProductFeatures features={product.features} />
+      <ProductSpecs specs={product.specs} />
+      <Section title="Сравнение с другими сериями" variant="alt">
+        <ComparisonTable
+          headers={[
+            'Характеристика',
+            product.name,
+            ...allProducts.map((p) => p.name),
+          ]}
+          rows={comparisonRows}
+        />
+      </Section>
+      <Section title="Часто задаваемые вопросы" variant="default">
+        <div className="max-w-3xl">
+          <FAQ items={product.faqs} />
+        </div>
+      </Section>
+      <CTASection
+        title={`Заинтересованы в ${product.name}?`}
+        description={`Запросите техническое предложение и образцы — поможем подобрать конфигурацию под вашу задачу.`}
+        primaryLabel="Запросить КП"
+        primaryHref="/kontakty"
+        secondaryLabel="Запросить образцы"
+        secondaryHref="/kontakty"
+      />
+    </>
+  );
+}
