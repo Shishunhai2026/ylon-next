@@ -16,7 +16,8 @@ export default function Header() {
   const [openDropdown, setOpenDropdown] = useState<string | null>(null);
 
   return (
-    <header className="fixed top-0 left-0 right-0 z-50 bg-navy/95 backdrop-blur-md border-b border-white/5">
+    <>
+      <header className="fixed top-0 left-0 right-0 z-50 bg-navy/95 backdrop-blur-md border-b border-white/5">
       <div className="container mx-auto px-4">
         <div className="flex items-center justify-between h-18">
           {/* Logo */}
@@ -88,7 +89,10 @@ export default function Header() {
           </button>
         </div>
       </div>
+      </header>
+      {/* Rendered outside <header>: its backdrop-filter would otherwise
+          become the containing block for this fixed-position overlay */}
       <MobileMenu isOpen={isOpen} onClose={() => setIsOpen(false)} />
-    </header>
+    </>
   );
 }
