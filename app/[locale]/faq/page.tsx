@@ -6,19 +6,21 @@ import CTASection from '@/components/ui/CTASection';
 import { generalFAQ } from '@/data/faq';
 
 export const metadata: Metadata = {
-  title: 'Часто задаваемые вопросы — герметичные молнии YILON',
+  title: 'Вопросы и ответы — герметичные молнии YILON',
   description:
-    'Ответы на часто задаваемые вопросы: заказ образцов, MOQ, сроки изготовления, доставка в Россию, оплата, сертификация.',
+    'Ответы на частые вопросы о молниях YILON: образцы, минимальный заказ, сроки производства, доставка в Россию, оплата, сертификация ЕАС.',
 };
 
 export default function FAQPage() {
   return (
     <>
-      <Breadcrumbs items={[{ label: 'Главная', href: '/' }, { label: 'FAQ' }]} />
+      <Breadcrumbs
+        items={[{ label: 'Главная', href: '/' }, { label: 'Вопросы и ответы' }]}
+      />
       <Section
         label="FAQ"
-        title="Часто задаваемые вопросы"
-        subtitle="Ответы на самые популярные вопросы о продукции YILON и условиях сотрудничества"
+        title="Частые вопросы"
+        subtitle="Образцы, минимальный заказ, сроки, доставка и оплата — коротко о главном"
         className="!pt-8"
       >
         <div className="max-w-3xl">
@@ -26,7 +28,7 @@ export default function FAQPage() {
         </div>
       </Section>
       <CTASection
-        title="Не нашли ответ?"
+        title="Не нашли ответ на свой вопрос?"
         description="Напишите нам — ответим лично в течение 24 часов."
         primaryLabel="Задать вопрос"
         primaryHref="/kontakty"

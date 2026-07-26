@@ -6,25 +6,42 @@ import Section from '@/components/ui/Section';
 import Card from '@/components/ui/Card';
 import ComparisonTable from '@/components/ui/ComparisonTable';
 import CTASection from '@/components/ui/CTASection';
-import { products } from '@/data/products';
+import { products, getSpecValue } from '@/data/products';
 
 export const metadata: Metadata = {
-  title: 'Продукция — герметичные молнии YILON',
+  title: 'Герметичные молнии — каталог YILON: PLASTICPROOF, METALPROOF, EASYPROOF',
   description:
-    'Полный каталог герметичных и водонепроницаемых молний YILON: PLASTICPROOF, METALPROOF, EASYPROOF, промышленные и огнестойкие застёжки. Доставка в Россию и СНГ.',
+    'Каталог герметичных и влагозащитных застёжек-молний YILON: серии PLASTICPROOF, METALPROOF, EASYPROOF, молнии для скоростных ворот и огнестойкие. Сравнение характеристик, доставка в Россию и СНГ.',
 };
 
 const comparisonHeaders = ['Характеристика', ...products.map((p) => p.name)];
 const comparisonRows = [
-  { label: 'Тип зубьев', values: products.map((p) => p.specs[0]?.value || '—') },
-  { label: 'Покрытие', values: products.map((p) => p.specs[1]?.value || '—') },
   {
-    label: 'Герметичность',
-    values: products.map((p) => p.specs[2]?.value || '—'),
+    label: 'Тип зубьев',
+    values: products.map((p) => getSpecValue(p, 'Тип зубьев')),
   },
-  { label: 'Прочность', values: products.map((p) => p.specs[3]?.value || '—') },
-  { label: 'Диапазон t°', values: products.map((p) => p.specs[4]?.value || '—') },
-  { label: 'MOQ', values: products.map((p) => p.specs[7]?.value || '—') },
+  {
+    label: 'Покрытие тесьмы',
+    values: products.map((p) => getSpecValue(p, 'Покрытие', 'Тесьма')),
+  },
+  {
+    label: 'Герметичность / защита',
+    values: products.map((p) =>
+      getSpecValue(p, 'Герметичность', 'Влагозащита', 'Защита проёма', 'Горение')
+    ),
+  },
+  {
+    label: 'Прочность на разрыв',
+    values: products.map((p) => getSpecValue(p, 'Прочность')),
+  },
+  {
+    label: 'Рабочая температура',
+    values: products.map((p) => getSpecValue(p, 'Рабочая температура')),
+  },
+  {
+    label: 'Минимальный заказ',
+    values: products.map((p) => getSpecValue(p, 'MOQ')),
+  },
 ];
 
 export default async function ProductsPage({
@@ -48,8 +65,8 @@ export default async function ProductsPage({
       />
       <Section
         label="Каталог"
-        title="Продукция YILON"
-        subtitle="Пять серий герметичных и специальных молний для любых отраслей"
+        title="Герметичные молнии YILON"
+        subtitle="Пять серий застёжек-молний: от влагозащитных для одежды до газонепроницаемых для гидрокостюмов и костюмов РХБЗ"
         className="!pt-8"
       >
         <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6 mb-16">
@@ -65,22 +82,22 @@ export default async function ProductsPage({
           ))}
         </div>
       </Section>
-      <Section title="Сравнение продуктовых линеек" variant="alt">
+      <Section title="Сравнение серий" variant="alt">
         <ComparisonTable headers={comparisonHeaders} rows={comparisonRows} />
         <p className="text-center text-gray-400 text-sm mt-6">
-          Не знаете какую серию выбрать?{' '}
+          Не уверены, какая серия подойдёт?{' '}
           <a href="/kontakty" className="text-orange-500 hover:underline">
-            Свяжитесь с нами
+            Напишите нам
           </a>{' '}
-          — поможем подобрать.
+          — подберём молнию под вашу задачу.
         </p>
       </Section>
       <CTASection
-        title="Готовы сделать заказ?"
-        description="Запросите коммерческое предложение или бесплатные образцы для тестирования."
+        title="Готовы оформить заказ?"
+        description="Запросите коммерческое предложение или бесплатные образцы для испытаний."
         primaryLabel="Получить КП"
         primaryHref="/kontakty"
-        secondaryLabel="Запросить образцы"
+        secondaryLabel="Получить образцы"
         secondaryHref="/kontakty"
       />
     </>

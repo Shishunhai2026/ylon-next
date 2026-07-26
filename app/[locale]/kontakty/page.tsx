@@ -26,7 +26,7 @@ export default function ContactPage() {
       <Section
         label="Контакты"
         title="Свяжитесь с нами"
-        subtitle="Ответим в течение 24 часов. Консультации на русском языке."
+        subtitle="Отвечаем в течение 24 часов, консультируем на русском языке"
         className="!pt-8"
       >
         <div className="grid md:grid-cols-5 gap-12">
@@ -35,36 +35,51 @@ export default function ContactPage() {
               <div className="bg-green-50 border border-green-200 rounded-xl p-8 text-center">
                 <div className="text-4xl mb-4">✅</div>
                 <h3 className="font-display text-xl font-bold text-navy mb-2">
-                  Запрос отправлен!
+                  Заявка отправлена
                 </h3>
                 <p className="text-gray-500">
-                  Мы свяжемся с вами в течение 24 часов.
+                  Ответим в течение 24 часов в рабочие дни.
                 </p>
               </div>
             ) : (
               <form onSubmit={handleSubmit} className="space-y-5">
                 <div>
                   <label className={labelClasses}>Имя *</label>
-                  <input type="text" required className={inputClasses} />
+                  <input
+                    type="text"
+                    required
+                    placeholder="Иван Петров"
+                    className={inputClasses}
+                  />
                 </div>
                 <div>
-                  <label className={labelClasses}>Email *</label>
-                  <input type="email" required className={inputClasses} />
+                  <label className={labelClasses}>Электронная почта *</label>
+                  <input
+                    type="email"
+                    required
+                    placeholder="name@company.ru"
+                    className={inputClasses}
+                  />
                 </div>
                 <div>
                   <label className={labelClasses}>Компания</label>
-                  <input type="text" className={inputClasses} />
+                  <input
+                    type="text"
+                    placeholder="ООО «Ваша компания»"
+                    className={inputClasses}
+                  />
                 </div>
                 <div>
                   <label className={labelClasses}>Сообщение *</label>
                   <textarea
                     required
                     rows={5}
+                    placeholder="Опишите задачу: тип молнии, объём, сроки"
                     className={inputClasses}
                   />
                 </div>
                 <Button type="submit" variant="primary" size="lg">
-                  Отправить запрос
+                  Отправить заявку
                 </Button>
               </form>
             )}
@@ -83,11 +98,11 @@ export default function ContactPage() {
             </div>
             <div className="bg-orange-50 rounded-xl p-6">
               <h3 className="font-display font-bold text-navy mb-2">
-                Работаем с
+                Работаем с заказчиками из
               </h3>
               <p className="text-sm text-gray-500">
-                Россия, Беларусь, Казахстан, Узбекистан, Кыргызстан, Армения и
-                другие страны СНГ
+                России, Беларуси, Казахстана, Узбекистана, Киргизии, Армении и
+                других стран СНГ
               </p>
             </div>
           </div>

@@ -4,9 +4,9 @@ import Section from '@/components/ui/Section';
 import { companyInfo } from '@/data/company';
 
 export const metadata: Metadata = {
-  title: 'Сертификаты YILON — ISO, REACH, SGS',
+  title: 'Сертификаты YILON — ISO 9001, REACH, RoHS, SGS',
   description:
-    'Международные сертификаты качества YILON: ISO 9001, REACH, RoHS, SGS, OEKO-TEX Standard 100. Соответствие европейским и международным стандартам.',
+    'Сертификаты качества YILON: ISO 9001, REACH, RoHS, SGS, OEKO-TEX Standard 100. Соответствие международным стандартам для герметичных застёжек-молний.',
 };
 
 export default function CertificatesPage() {
@@ -17,8 +17,8 @@ export default function CertificatesPage() {
       />
       <Section
         label="Сертификация"
-        title="Международные сертификаты качества"
-        subtitle="Каждая серия продукции YILON соответствует жёстким международным стандартам"
+        title="Международные сертификаты"
+        subtitle="Каждая серия продукции YILON соответствует международным стандартам качества и безопасности"
         className="!pt-8"
       >
         <div className="grid sm:grid-cols-2 gap-8 max-w-3xl">
@@ -35,7 +35,7 @@ export default function CertificatesPage() {
                   {cert}
                 </h3>
                 <p className="text-gray-400 text-sm">
-                  Сертификат действителен. Предоставляется по запросу.
+                  Действующий сертификат, предоставим по запросу.
                 </p>
               </div>
             </div>

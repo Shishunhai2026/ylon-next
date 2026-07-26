@@ -10,8 +10,8 @@ export default function Applications({ applications }: ApplicationsProps) {
   return (
     <Section
       label="Отрасли"
-      title="Где применяются наши молнии"
-      subtitle="Герметичные молнии YILON используются в самых требовательных сферах"
+      title="Где применяются молнии YILON"
+      subtitle="Наши застёжки-молнии работают там, где протечка недопустима"
       variant="dark"
     >
       <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-5">

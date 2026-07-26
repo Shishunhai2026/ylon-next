@@ -25,7 +25,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const app = applications.find((a) => a.slug === slug);
   if (!app) return {};
   return {
-    title: `${app.name} — герметичные молнии YILON`,
+    title: `Молнии для отрасли «${app.name}» — YILON`,
     description: app.description,
   };
 }
@@ -50,7 +50,7 @@ export default async function SolutionPage({ params }: Props) {
       <Breadcrumbs
         items={[
           { label: 'Главная', href: '/' },
-          { label: 'Решения', href: '/resheniya' },
+          { label: 'Отрасли', href: '/resheniya' },
           { label: app.name },
         ]}
       />
@@ -63,7 +63,7 @@ export default async function SolutionPage({ params }: Props) {
         <div className="text-6xl mb-8">{app.icon}</div>
       </Section>
       {relatedProducts.length > 0 && (
-        <Section title="Подходящие продукты" variant="alt">
+        <Section title="Подходящие серии" variant="alt">
           <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
             {relatedProducts.map((p) => (
               <Card
@@ -80,7 +80,7 @@ export default async function SolutionPage({ params }: Props) {
       )}
       <CTASection
         title={`Нужны молнии для отрасли «${app.name}»?`}
-        description="Отправьте запрос с описанием задачи — подберём оптимальное решение."
+        description="Опишите задачу — подберём серию и рассчитаем стоимость."
         primaryLabel="Получить консультацию"
         primaryHref="/kontakty"
       />

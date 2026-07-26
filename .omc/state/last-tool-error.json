@@ -1,0 +1,7 @@
+{
+  "tool_name": "PowerShell",
+  "tool_input_preview": "{\"command\":\"Set-Location \\\"D:\\\\cc\\\\zipper\\\\ylon-next\\\"; git diff data/products.ts | Select-Object -First 60\",\"description\":\"Check diff of products.ts for rebrand status\"}",
+  "error": "Exit code 255\nwarning: in the working copy of 'data/products.ts', LF will be replaced by CRLF the next time Git touches it\ndiff --git a/data/products.ts b/data/products.ts\r\nindex efacbfa..49b68cb 100644\r\n--- a/data/products.ts\r\n+++ b/data/products.ts\r\n@@ -14,31 +14,33 @@ export const products: Product[] = [\r\n   {\r\n     slug: 'plasticproof',\r\n     name: 'PLASTICPROOF',\r\n-    nameRu: 'Смоляные герметичные молнии',\r\n-    heroDescription: 'Литая пластиковая застёжка с двойным TPU-покрытием. Герметич...",
+  "timestamp": "2026-07-26T08:24:59.684Z",
+  "retry_count": 1
+}

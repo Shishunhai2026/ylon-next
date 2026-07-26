@@ -28,10 +28,10 @@ export default async function HomePage({
       <Stats items={companyInfo.stats} />
       <CTASection
         title="Готовы обсудить ваш проект?"
-        description="Отправьте запрос — мы подготовим техническое предложение и рассчитаем стоимость в течение 24 часов. Возможна отправка образцов для тестирования."
+        description="Отправьте заявку — подготовим техническое предложение и рассчитаем стоимость за 24 часа. Бесплатно вышлем образцы для испытаний."
         primaryLabel="Связаться с нами"
         primaryHref="/kontakty"
-        secondaryLabel="Скачать каталог PDF"
+        secondaryLabel="Скачать каталог (PDF)"
         secondaryHref="#"
       />
     </>

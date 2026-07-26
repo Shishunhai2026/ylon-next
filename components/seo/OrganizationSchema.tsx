@@ -8,7 +8,7 @@ export default function OrganizationSchema() {
     alternateName: ['YILON', 'YILON Zipper', 'YILON Россия'],
     url: SITE_CONFIG.domain,
     description:
-      'Производитель газонепроницаемых и водонепроницаемых молний для гидрокостюмов, военного снаряжения, туристической экипировки и промышленного применения.',
+      'Производитель газонепроницаемых и водонепроницаемых застёжек-молний для сухих гидрокостюмов, военной экипировки, туристического снаряжения и промышленности.',
     foundingDate: String(SITE_CONFIG.foundingYear),
     address: {
       '@type': 'PostalAddress',

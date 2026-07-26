@@ -10,8 +10,8 @@ export default function ProductsGrid({ products }: ProductsGridProps) {
   return (
     <Section
       label="Наша продукция"
-      title="Продуктовые линейки"
-      subtitle="Пять серий герметичных молний для любых задач — от лёгкого туристического снаряжения до тяжёлого промышленного применения"
+      title="Серии герметичных молний"
+      subtitle="Пять серий застёжек-молний — от влагозащитных для одежды до газонепроницаемых для гидрокостюмов и промышленных ворот"
       id="products"
     >
       <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">

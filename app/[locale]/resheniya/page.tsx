@@ -7,9 +7,9 @@ import CTASection from '@/components/ui/CTASection';
 import { applications } from '@/data/applications';
 
 export const metadata: Metadata = {
-  title: 'Отраслевые решения — герметичные молнии YILON',
+  title: 'Молнии по отраслям — решения YILON для вашего применения',
   description:
-    'Герметичные молнии для гидрокостюмов, военного снаряжения, туристической экипировки, медицины, промышленности. Подберём решение под вашу задачу.',
+    'Герметичные и влагозащитные молнии YILON для гидрокостюмов, военной экипировки, туристического снаряжения, медицины и промышленности. Подберём серию под вашу задачу.',
 };
 
 export default async function SolutionsPage({
@@ -23,12 +23,12 @@ export default async function SolutionsPage({
   return (
     <>
       <Breadcrumbs
-        items={[{ label: 'Главная', href: '/' }, { label: 'Решения' }]}
+        items={[{ label: 'Главная', href: '/' }, { label: 'Отрасли' }]}
       />
       <Section
-        label="Решения"
-        title="Отраслевые решения"
-        subtitle="YILON предлагает специализированные решения для ключевых отраслей"
+        label="Отрасли"
+        title="Решения по отраслям"
+        subtitle="Шесть ключевых применений застёжек-молний YILON — с подходящими сериями для каждого"
         className="!pt-8"
       >
         <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
@@ -52,7 +52,7 @@ export default async function SolutionsPage({
       </Section>
       <CTASection
         title="Не нашли свою отрасль?"
-        description="Мы работаем с нестандартными применениями. Опишите вашу задачу — предложим решение."
+        description="Мы работаем и с нестандартными применениями. Опишите задачу — предложим решение."
         primaryLabel="Связаться с нами"
         primaryHref="/kontakty"
       />
