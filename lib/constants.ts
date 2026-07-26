@@ -1,5 +1,5 @@
 export const SITE_CONFIG = {
-  name: 'SZIP — Герметичные молнии',
+  name: 'YILON — Герметичные молнии',
   domain: 'https://ylon.ru',
   enDomain: 'https://www.szip-zipper.com',
   locale: 'ru',

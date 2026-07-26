@@ -25,7 +25,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const app = applications.find((a) => a.slug === slug);
   if (!app) return {};
   return {
-    title: `${app.name} — герметичные молнии SZIP`,
+    title: `${app.name} — герметичные молнии YILON`,
     description: app.description,
   };
 }

@@ -78,7 +78,7 @@ export default function ContactPage() {
                 <p>✉️ {SITE_CONFIG.email}</p>
                 <p>📱 WhatsApp: +86 138 0000 0000</p>
                 <p>📱 Telegram: {SITE_CONFIG.telegram}</p>
-                <p>🏭 Дунтай SZIP Наука и Технологии, ООО</p>
+                <p>🏭 Дунтай YILON Наука и Технологии, ООО</p>
               </div>
             </div>
             <div className="bg-orange-50 rounded-xl p-6">

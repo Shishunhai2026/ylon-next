@@ -27,7 +27,7 @@ export default function Advantages() {
   return (
     <Section
       label="Преимущества"
-      title="Почему выбирают SZIP"
+      title="Почему выбирают YILON"
       subtitle="Надёжная альтернатива европейским и японским брендам с подтверждённым качеством"
       variant="alt"
     >

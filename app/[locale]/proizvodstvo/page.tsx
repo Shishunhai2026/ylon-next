@@ -4,9 +4,9 @@ import Section from '@/components/ui/Section';
 import CTASection from '@/components/ui/CTASection';
 
 export const metadata: Metadata = {
-  title: 'Производство герметичных молний SZIP',
+  title: 'Производство герметичных молний YILON',
   description:
-    'Полный производственный цикл SZIP: от разработки TPU-компаунда до финальной сборки. Современное оборудование, лаборатория тестирования, контроль качества.',
+    'Полный производственный цикл YILON: от разработки TPU-компаунда до финальной сборки. Современное оборудование, лаборатория тестирования, контроль качества.',
 };
 
 const productionSteps = [
@@ -44,7 +44,7 @@ export default function ProductionPage() {
       />
       <Section
         label="Производство"
-        title="Как производятся герметичные молнии SZIP"
+        title="Как производятся герметичные молнии YILON"
         subtitle="Полный производственный цикл под одной крышей — от разработки до отгрузки"
         className="!pt-8"
       >

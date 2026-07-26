@@ -4,9 +4,9 @@ import Section from '@/components/ui/Section';
 import { companyInfo } from '@/data/company';
 
 export const metadata: Metadata = {
-  title: 'Сертификаты SZIP — ISO, REACH, SGS',
+  title: 'Сертификаты YILON — ISO, REACH, SGS',
   description:
-    'Международные сертификаты качества SZIP: ISO 9001, REACH, RoHS, SGS, OEKO-TEX Standard 100. Соответствие европейским и международным стандартам.',
+    'Международные сертификаты качества YILON: ISO 9001, REACH, RoHS, SGS, OEKO-TEX Standard 100. Соответствие европейским и международным стандартам.',
 };
 
 export default function CertificatesPage() {
@@ -18,7 +18,7 @@ export default function CertificatesPage() {
       <Section
         label="Сертификация"
         title="Международные сертификаты качества"
-        subtitle="Каждая серия продукции SZIP соответствует жёстким международным стандартам"
+        subtitle="Каждая серия продукции YILON соответствует жёстким международным стандартам"
         className="!pt-8"
       >
         <div className="grid sm:grid-cols-2 gap-8 max-w-3xl">

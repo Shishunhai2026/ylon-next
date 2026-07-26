@@ -24,7 +24,7 @@ export default function Header() {
             href="/"
             className="font-display text-2xl font-bold text-white no-underline"
           >
-            SZIP<span className="text-orange-500">.</span>
+            YILON<span className="text-orange-500">.</span>
           </Link>
 
           {/* Desktop Nav */}

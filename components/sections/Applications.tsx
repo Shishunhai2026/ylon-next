@@ -11,7 +11,7 @@ export default function Applications({ applications }: ApplicationsProps) {
     <Section
       label="Отрасли"
       title="Где применяются наши молнии"
-      subtitle="Герметичные молнии SZIP используются в самых требовательных сферах"
+      subtitle="Герметичные молнии YILON используются в самых требовательных сферах"
       variant="dark"
     >
       <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-5">

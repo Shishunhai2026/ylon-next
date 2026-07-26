@@ -67,7 +67,7 @@ export default function Footer() {
         <div className="mt-12 pt-6 border-t border-white/5 text-center text-xs text-white/30">
           <p>
             &copy; {new Date().getFullYear()} {t('footer.copyright')} | Дунтай
-            SZIP Наука и Технологии, ООО |{' '}
+            YILON Наука и Технологии, ООО |{' '}
             <a
               href={SITE_CONFIG.enDomain}
               className="hover:text-white/50 transition-colors"

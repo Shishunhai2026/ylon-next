@@ -6,7 +6,7 @@ import CTASection from '@/components/ui/CTASection';
 import { generalFAQ } from '@/data/faq';
 
 export const metadata: Metadata = {
-  title: 'Часто задаваемые вопросы — герметичные молнии SZIP',
+  title: 'Часто задаваемые вопросы — герметичные молнии YILON',
   description:
     'Ответы на часто задаваемые вопросы: заказ образцов, MOQ, сроки изготовления, доставка в Россию, оплата, сертификация.',
 };
@@ -18,7 +18,7 @@ export default function FAQPage() {
       <Section
         label="FAQ"
         title="Часто задаваемые вопросы"
-        subtitle="Ответы на самые популярные вопросы о продукции SZIP и условиях сотрудничества"
+        subtitle="Ответы на самые популярные вопросы о продукции YILON и условиях сотрудничества"
         className="!pt-8"
       >
         <div className="max-w-3xl">

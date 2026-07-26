@@ -21,8 +21,8 @@ const unbounded = Unbounded({
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_CONFIG.domain),
   title: {
-    default: 'Герметичные молнии от производителя | SZIP',
-    template: '%s | SZIP',
+    default: 'Герметичные молнии от производителя | YILON',
+    template: '%s | YILON',
   },
   description:
     'Профессиональные газонепроницаемые и водонепроницаемые застёжки-молнии для гидрокостюмов, военного снаряжения, туристической экипировки и промышленного применения. Надёжная альтернатива YKK и TIZIP.',

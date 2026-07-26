@@ -4,9 +4,9 @@ import Section from '@/components/ui/Section';
 import CTASection from '@/components/ui/CTASection';
 
 export const metadata: Metadata = {
-  title: 'Доставка герметичных молний в Россию и СНГ | SZIP',
+  title: 'Доставка герметичных молний в Россию и СНГ | YILON',
   description:
-    'Доставка герметичных молний SZIP в Россию и страны СНГ. Карго-доставка от 15 дней, авиадоставка от 7 дней. Условия оплаты для российских клиентов.',
+    'Доставка герметичных молний YILON в Россию и страны СНГ. Карго-доставка от 15 дней, авиадоставка от 7 дней. Условия оплаты для российских клиентов.',
 };
 
 const deliveryOptions = [

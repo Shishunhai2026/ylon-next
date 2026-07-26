@@ -7,7 +7,7 @@ import CTASection from '@/components/ui/CTASection';
 import { applications } from '@/data/applications';
 
 export const metadata: Metadata = {
-  title: 'Отраслевые решения — герметичные молнии SZIP',
+  title: 'Отраслевые решения — герметичные молнии YILON',
   description:
     'Герметичные молнии для гидрокостюмов, военного снаряжения, туристической экипировки, медицины, промышленности. Подберём решение под вашу задачу.',
 };
@@ -28,7 +28,7 @@ export default async function SolutionsPage({
       <Section
         label="Решения"
         title="Отраслевые решения"
-        subtitle="SZIP предлагает специализированные решения для ключевых отраслей"
+        subtitle="YILON предлагает специализированные решения для ключевых отраслей"
         className="!pt-8"
       >
         <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">

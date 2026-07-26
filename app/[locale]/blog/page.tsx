@@ -6,7 +6,7 @@ import BlogSidebar from '@/components/blog/BlogSidebar';
 import { getAllPosts } from '@/lib/blog';
 
 export const metadata: Metadata = {
-  title: 'Блог — статьи о герметичных молниях | SZIP',
+  title: 'Блог — статьи о герметичных молниях | YILON',
   description:
     'Полезные статьи и руководства по выбору, применению и обслуживанию герметичных и водонепроницаемых молний. Технические обзоры, сравнения, кейсы.',
 };

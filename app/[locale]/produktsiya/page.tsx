@@ -9,9 +9,9 @@ import CTASection from '@/components/ui/CTASection';
 import { products } from '@/data/products';
 
 export const metadata: Metadata = {
-  title: 'Продукция — герметичные молнии SZIP',
+  title: 'Продукция — герметичные молнии YILON',
   description:
-    'Полный каталог герметичных и водонепроницаемых молний SZIP: PLASTICPROOF, METALPROOF, EASYPROOF, промышленные и огнестойкие застёжки. Доставка в Россию и СНГ.',
+    'Полный каталог герметичных и водонепроницаемых молний YILON: PLASTICPROOF, METALPROOF, EASYPROOF, промышленные и огнестойкие застёжки. Доставка в Россию и СНГ.',
 };
 
 const comparisonHeaders = ['Характеристика', ...products.map((p) => p.name)];
@@ -48,7 +48,7 @@ export default async function ProductsPage({
       />
       <Section
         label="Каталог"
-        title="Продукция SZIP"
+        title="Продукция YILON"
         subtitle="Пять серий герметичных и специальных молний для любых отраслей"
         className="!pt-8"
       >

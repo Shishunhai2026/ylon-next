@@ -5,7 +5,7 @@
 @custom-variant dark (&:is(.dark *));
 
 @theme {
-  /* SZIP brand tokens */
+  /* YILON brand tokens */
   --color-navy: #0a1628;
   --color-navy-light: #111d35;
   --color-blue: #1a3a5c;
@@ -151,7 +151,7 @@
   }
 }
 
-/* SZIP shared utilities */
+/* YILON shared utilities */
 @utility section-padding {
   @apply py-20 md:py-28;
 }
